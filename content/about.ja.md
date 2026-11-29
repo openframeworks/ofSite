@@ -44,11 +44,11 @@ openFrameworksには、いくつかの目標があります。協調的である
 
 openFrameworksの開発は、協調的に行われています。[多くの人々](https://github.com/openframeworks/openFrameworks/contributors)の参加、[活発な議論](http://forum.openframeworks.cc/)、[アドオン](http://ofxaddons.com/)と[プロジェクト](../gallery)への貢献によって繁栄しています。わたしたちは、openFrameworksをまず自分自身のために利用し、その後エコシステムに還元することを推奨しています。
 
-openFramewroksは、協同作業によって開発されています。分散バージョン管理システムである、Gitを使用してします。それは、誰もがブランチを作成し、実験して、助言できるということです。GitHubのネットワークダイアグラムを見てください。宇宙人によるダイアグラムのように、たくさんのブランチが織りこまれ、お互いにpullしながら一体化されています。世界中に拡がる巨大なコミュニティーがあり、コードの中核を開発しています。バグを修正したり、pullリクエストを処理したり、ツールを作成したり、自分達がやりたい方法で参加しています。これは世界規模のプロジェクトで、アメリカで朝目を覚ますと、アジアやヨーロッパの開発者からの大量のpullリクエストや問題点を指摘するemailでinboxがいっぱになっていることが日常となっています。70人以上が、openFrameworksの中核に直に関わっていて、数百人もの開発者がコードをforkしたり、いろいろな方法で貢献しています。
+openFrameworksは、協同作業によって開発されています。分散バージョン管理システムである、Gitを使用してします。それは、誰もがブランチを作成し、実験して、助言できるということです。GitHubのネットワークダイアグラムを見てください。宇宙人によるダイアグラムのように、たくさんのブランチが織りこまれ、お互いにpullしながら一体化されています。世界中に拡がる巨大なコミュニティーがあり、コードの中核を開発しています。バグを修正したり、pullリクエストを処理したり、ツールを作成したり、自分達がやりたい方法で参加しています。これは世界規模のプロジェクトで、アメリカで朝目を覚ますと、アジアやヨーロッパの開発者からの大量のpullリクエストや問題点を指摘するemailでinboxがいっぱになっていることが日常となっています。70人以上が、openFrameworksの中核に直に関わっていて、数百人もの開発者がコードをforkしたり、いろいろな方法で貢献しています。
 
 **シンプルさ**
 
-openFramewroksは、使い易さとシンプルさのバランスをとろうとしています。初期バージョンの頃は、openFrameworksは主にC++とOpenGLの教育のために用いられていました。しかし時が経つにつれ、豊富な実例がより進んだ応用的な内容に最適な学習方法になってきていました。
+openFrameworksは、使い易さとシンプルさのバランスをとろうとしています。初期バージョンの頃は、openFrameworksは主にC++とOpenGLの教育のために用いられていました。しかし時が経つにつれ、豊富な実例がより進んだ応用的な内容に最適な学習方法になってきていました。
 
 私たちは、openFrameworksを、特に他の言語や環境に慣れ親しんでいる人たちにとって、限りなくシンプルにしておきたいと考えます。C++は「巨大な」言語で、様々なタイプのC++コードを書くことが可能です。もし書店に行けば、膨大な数のC++の書籍を目にするでしょう。エキスパートになるためのライブラリを作成しようとはしていません。それは書籍などを参照してください。そうではなく、パターンや手法やコードのスタイルが、シンプルで首尾一貫しているようにしたいのです。私たちは、Processingと同等の機能を獲得することに注力しています。多くの機能はよく似ていますので、他のフレームワークからの意向が容易となっています。
 
@@ -62,31 +62,31 @@ openFrameworksは、「驚き最小の原則」に基づいています。つま
 
 openFrameworksは、クロスプラットフォームなツールキットです。openFrameworksは様々な開発環境とオペレーティングシステムを可能な限りサポートします。openFrameworksをダウンロードする際にはプラットフォームと開発環境が選択可能です。そして、様々なサンプルとプロジェクトが付属してきます。移植が困難なコードは主要パートとは別に隔離されていて、アドオンとして提供されます。
 
-openFramewroksは複数のプラットフォームで動作するようにデザインされています。OS X、Windows、Linux、iOS、Android、ARMに拡張されたLinuxなどです。さらに、BlackBerry PlayBookなどの実験的なプラットフォームにも対応しています。openFramewroksの開発者達は、AndroidにおけるJavaや、iOSにおけるObjective-Cなど、他の言語とのインターフェイスを、とても賢く実装しています。
+openFrameworksは複数のプラットフォームで動作するようにデザインされています。OS X、Windows、Linux、iOS、Android、ARMに拡張されたLinuxなどです。さらに、BlackBerry PlayBookなどの実験的なプラットフォームにも対応しています。openFrameworksの開発者達は、AndroidにおけるJavaや、iOSにおけるObjective-Cなど、他の言語とのインターフェイスを、とても賢く実装しています。
 
 クロスプラットフォームの楽しみは、自分のアイデアをあるプラットームから別のものへ簡単に移行できることです。ラップトップでスケッチして、すぐにスマートフォンで実行することが可能です。プラットフォーム間におこる様々なつまらない作業に悩まされることなく、アイデアを第一にすることができるのです。
 
-openFramewroksは本質的に、OpenGL、Cairo、FreeType、FreeImage、OpenCVといった他のライブラリを包括しています。openFramewroksを、ユーザ側コード(つまりあなたが記述するコード)と、それらのライブラリの間のレイヤーと考えることも可能です。それらのライブラリは異なるスタイル、イデオム、手法を用いています。私たちは、それらを包括してより一環して明快になるようにしているのです。
+openFrameworksは本質的に、OpenGL、Cairo、FreeType、FreeImage、OpenCVといった他のライブラリを包括しています。openFrameworksを、ユーザ側コード(つまりあなたが記述するコード)と、それらのライブラリの間のレイヤーと考えることも可能です。それらのライブラリは異なるスタイル、イデオム、手法を用いています。私たちは、それらを包括してより一環して明快になるようにしているのです。
 
 **パワフル**
 
 openFrameworksはパワフルです。例えばOpenCVのライブラリのようにグラフィクスカードなどのハードウェアを効果的に使用したり、カメラなどの周辺機器に接続したりするような際に効力を発揮します。
 
-私たちがC++を選択したのは、最終的に低レベル(機械に近い側)で動くの言語であるのに関わらず、高レベルな方法でプログラムできるからです。C++は古い言語であるCの拡張なので、オールドスクールなC言語による非常に低レベルな所から、C++の高レベルな部分まで書くことが可能です。openFramewroksでは、シンプルで明快でありながら、コードが強力に動く、という双方の利点を結びつけようとしています。またC++を使用することで、CやC++で書かれた多くの既存のライブラリを他の言語へ移植することなく接続することができます。
+私たちがC++を選択したのは、最終的に低レベル(機械に近い側)で動くの言語であるのに関わらず、高レベルな方法でプログラムできるからです。C++は古い言語であるCの拡張なので、オールドスクールなC言語による非常に低レベルな所から、C++の高レベルな部分まで書くことが可能です。openFrameworksでは、シンプルで明快でありながら、コードが強力に動く、という双方の利点を結びつけようとしています。またC++を使用することで、CやC++で書かれた多くの既存のライブラリを他の言語へ移植することなく接続することができます。
 
 **拡張性**
 
-openFrameworksは拡張性があります。もしopenFrameworksに何かが欠けているのき気付いたら、拡張のためのアドオンは簡単に作成可能です。openFramewroksでは一般的に、新規に機能を開発するよりも、アドオンとしてライブラリに組み込まれて使用されます。openFrameworksにライブラリが格納されても、ライブラリは将来のハッキングのために外部に公開されています。
+openFrameworksは拡張性があります。もしopenFrameworksに何かが欠けているのき気付いたら、拡張のためのアドオンは簡単に作成可能です。openFrameworksでは一般的に、新規に機能を開発するよりも、アドオンとしてライブラリに組み込まれて使用されます。openFrameworksにライブラリが格納されても、ライブラリは将来のハッキングのために外部に公開されています。
 
-openFramewroksのイメージは、欲しいものを制作する際の足場、もしくは支えとなるものです。可能な限り全てのものを内包するのではなく、中心となる光を維持することが、制作の助けとなります。openFramewroksは、コードやライブラリや手法を付加するための“アドオン(addon)”という仕組みが用意されています。それらは、ユーザー間でシェアーしたり、必要に応じてプロジェクトの中に織り込むことが可能です。
+openFrameworksのイメージは、欲しいものを制作する際の足場、もしくは支えとなるものです。可能な限り全てのものを内包するのではなく、中心となる光を維持することが、制作の助けとなります。openFrameworksは、コードやライブラリや手法を付加するための“アドオン(addon)”という仕組みが用意されています。それらは、ユーザー間でシェアーしたり、必要に応じてプロジェクトの中に織り込むことが可能です。
 
-openFramewroksのアドオンは、コードのスニペット(断片)として作成可能です。また、OpenNIやTesseract、Box2dといったより複雑なライブラリのラッパーとしても機能します。アドオンの名前は、openFramewroksのコア機能と区別するために、“ofx”という接頭辞から始まります。また、ofxOpenCvのように多くの人が使いたいと思う一方で、全てのプロジェクトには必要ではない機能を、コア・アドオンとして用意しています。
+openFrameworksのアドオンは、コードのスニペット(断片)として作成可能です。また、OpenNIやTesseract、Box2dといったより複雑なライブラリのラッパーとしても機能します。アドオンの名前は、openFrameworksのコア機能と区別するために、“ofx”という接頭辞から始まります。また、ofxOpenCvのように多くの人が使いたいと思う一方で、全てのプロジェクトには必要ではない機能を、コア・アドオンとして用意しています。
 
 私たちは http://ofxaddons.com のサイトを通してコミュニティーによるアドオン開発をサポートし組織化しようとしています。このサイトは、GitHubのリポジトリから“ofx”がタイトルにあるものを探し出して、自動的に収集されています。現在、1500以上のアドオンが存在しています。
 
 **みんなでやろう Do it with others (DIWO)**
 
-openFramewroksの活動の精神は「みんなでやろう Do it with others (DIWO)」です。私たちは、「自分でやろう Do it yourself (DIY)」の精神を愛しています。その精神は、InstructablesやMakeのようなチュートリアルサイトで盛んに宣伝されてきました。しかし、私たちは「社会的に (みんなで)」という考え方にも魅力を感じています。ワークショップや開発者の集まりハッカソン、ミートアップ、オンラインでは、フォーラムやメーリングリストなどを通じてDIWOを実践しています。ギャングサインもあります。何故なら、ギャングにはギャングサインが必要だからです。重要なのは、あたなは１人ではないということです。コードの創造的な側面を学んだり、教えたり、ハッキングしたり探索する素晴しいグループや人々が存在しているのです。
+openFrameworksの活動の精神は「みんなでやろう Do it with others (DIWO)」です。私たちは、「自分でやろう Do it yourself (DIY)」の精神を愛しています。その精神は、InstructablesやMakeのようなチュートリアルサイトで盛んに宣伝されてきました。しかし、私たちは「社会的に (みんなで)」という考え方にも魅力を感じています。ワークショップや開発者の集まりハッカソン、ミートアップ、オンラインでは、フォーラムやメーリングリストなどを通じてDIWOを実践しています。ギャングサインもあります。何故なら、ギャングにはギャングサインが必要だからです。重要なのは、あたなは１人ではないということです。コードの創造的な側面を学んだり、教えたり、ハッキングしたり探索する素晴しいグループや人々が存在しているのです。
 
 まだ、グループに参加していないなら、歓迎します!
 
@@ -159,7 +159,7 @@ openFrameworksは本来、開発の代替手段の「骨組」を提供するこ
 貢献者とサポーター
 ----------------
 
-openFramewroksは、様々な分野に分散する開発者達を連結する、開発者の[小さなコアチーム](/development/#contributors)によって活発に開発されています。何人かの[セクションリーダー](/development/#contributors)がopenFramewroksの各部門を代表してメンテナンスしています。
+openFrameworksは、様々な分野に分散する開発者達を連結する、開発者の[小さなコアチーム](/development/#contributors)によって活発に開発されています。何人かの[セクションリーダー](/development/#contributors)がopenFrameworksの各部門を代表してメンテナンスしています。
 
 多くの組織が、助成金、寄付、国際的な開発者会議のためのホスティングパートナーとして多大な強力をしてきました。開発者会議には、多くの国から参加者が集まり一箇所に何日も滞在するために、多くのリソースを必要とします。
 
@@ -181,18 +181,18 @@ Ars Electronica 2008において[Ars Electronica Festival and Futurelab](http://
 
 **[Ford Foundation](http://www.fordfoundation.org/)**
 
-openFramewroks開発者会議において[Ford Foundation](http://www.fordfoundation.org/) に支援していただいたことを感謝します。
+openFrameworks開発者会議において[Ford Foundation](http://www.fordfoundation.org/) に支援していただいたことを感謝します。
 
 **[Parsons the New School for Design](http://amt.parsons.edu)**
 
 **[Frank-Ratchye STUDIO for Creative Inquiry](http://studioforcreativeinquiry.org/)**
 
-[Frank-Ratchye STUDIO for Creative Inquiry](http://studioforcreativeinquiry.org/)には、最初のopenFramewroks開発者会議と、openFramewroks開発者のための支援金を提供して頂いたことを感謝します。
+[Frank-Ratchye STUDIO for Creative Inquiry](http://studioforcreativeinquiry.org/)には、最初のopenFrameworks開発者会議と、openFrameworks開発者のための支援金を提供して頂いたことを感謝します。
 
 
 **[山口情報芸術センター [YCAM]](http://www.ycam.jp/)**
 
-[YCAM](http://www.ycam.jp/)は、2008年の最初の [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam)の主催や、[LabACT series](http://interlab.ycam.jp/en/projects/labact/eye-tracking-study) におけるEyeWriteの使用の探求のような多くのoFに関連したイベント、また、[ofxTimeline](http://interlab.ycam.jp/projects/guestresearch/vol2) と [mapamok](http://interlab.ycam.jp/projects/guestresearch/vol1)のようなオープンソースのアートエンジニアリングのツールを開発する[ゲスト・リサーチ・プロジェクト](http://interlab.ycam.jp/projects/guestresearch)、最近では、[第3回openFramewroks](http://interlab.ycam.jp/projects/of-devcon2013)開発者会議を主催していただきました。感謝します。
+[YCAM](http://www.ycam.jp/)は、2008年の最初の [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam)の主催や、[LabACT series](http://interlab.ycam.jp/en/projects/labact/eye-tracking-study) におけるEyeWriteの使用の探求のような多くのoFに関連したイベント、また、[ofxTimeline](http://interlab.ycam.jp/projects/guestresearch/vol2) と [mapamok](http://interlab.ycam.jp/projects/guestresearch/vol1)のようなオープンソースのアートエンジニアリングのツールを開発する[ゲスト・リサーチ・プロジェクト](http://interlab.ycam.jp/projects/guestresearch)、最近では、[第3回openFrameworks](http://interlab.ycam.jp/projects/of-devcon2013)開発者会議を主催していただきました。感謝します。
 
 私たちは、多くの有名な施設や組織が、複数日のワークショップと“oF Lab”イベントを開催したことを誇りに思います。([Wiki](http://wiki.openframeworks.cc/index.php?title=Education)により詳細なリストがあります。)
 

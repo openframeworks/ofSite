@@ -12,7 +12,7 @@
     *   [1.1 Processingは実際どのように動作しているのか?][3]
         *   [1.1.1 クラスの拡張とは? (基底クラスとサブクラスって何?)][4]
         *   [1.1.2 了解、じゃあProcessingではそれはどうやるの?][5]
-    *   [1.2 openFramewroksはどうやって動いているの?][6]
+    *   [1.2 openFrameworksはどうやって動いているの?][6]
         *   [1.2.1 Main.cppの詳細][7]
     *   [1.3 Java vs. C++ コンパイルのプロセス][8]
     *   [1.4 C++ではクラスはどうやって動かすの? (2つのファイル!?)][9]
@@ -125,7 +125,7 @@ class TripleEnemy : public Enemy
 しかしながら、プロセッシングはこうした方法をコンパイラから隠しています。Processingは実際基底クラス(pApplet)を動かしています。あなたが記述したプログラムはすべて、もちろんクラスも含め、Processingのアプリケーション内部では、自動的に動作してるProcessingエンジンの基底クラスを派生させています。あなたがdraw()やsetup()関数を書いた時、実際にはProcessingの基底クラスの中になるdraw()やsetup()関数を再定義しているのです。
 
 
-## <a id="How_OpenFrameworks_Works."></a>openFramewroksはどうやって動いているの?
+## <a id="How_OpenFrameworks_Works."></a>openFrameworksはどうやって動いているの?
 
 openFrameworksは、Processingとよく似た方法で作られています。ただ、煩雑な部分もそのまま隠していません。しかし、testApp.hを開いてみると\#include "ofMain.h" という行のすぐ下に、"class TestApp : public ofSimpleApp{"という記述がみられます。
 
@@ -504,7 +504,7 @@ Processingと違って、openFrameworksはプログラムのループ構造の�
 
 ### <a id="How_in_the_world_do_I_print_to_the_console.3F"></a>コンソールに出力するには?
 
-コンソールに出力するには、2つの方法があります。最初の1つはprintfで、とても強固ですがやや複雑です。openFramewroksに標準で含まれています。
+コンソールに出力するには、2つの方法があります。最初の1つはprintfで、とても強固ですがやや複雑です。openFrameworksに標準で含まれています。
 
 2つ目は、iostreamを使用する方法です。より単純ですが、その代わりやや強固さに欠けます。標準ではopenFrameworksには含まれていません。
 

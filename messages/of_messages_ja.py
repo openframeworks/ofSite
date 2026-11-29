@@ -15,7 +15,7 @@ MESSAGES = {
     "最新のリリース(${currentVersion})の入手と、openFrameworksを作動させるためのセットアップガイド。",
 
     'Reference for openFrameworks classes, functions and addons. You can also check the <a href="/tutorials">tutorials section<a>.':
-    'openFramewroksのクラス、関数、アドオンのリファレンス資料。ガイドやチュートリアルは、tutorialを参照してください。',
+    'openFrameworksのクラス、関数、アドオンのリファレンス資料。ガイドやチュートリアルは、tutorialを参照してください。',
 
     'The forum is a place to meet other people working with openFrameworks. It\'s a place to share your work, or find help solving problems.':
     'フォーラムは、openFrameworksに関係する多くの仲間と交流する場となっています。',
@@ -64,7 +64,7 @@ MESSAGES = {
 
     'Getting Started!': 'はじめてみよう!',
 
-    'Download & set up openFrameworks': 'openFramewroksのダウンロードとセットアップ',
+    'Download & set up openFrameworks': 'openFrameworksのダウンロードとセットアップ',
 
     'Explore the examples': 'サンプルを調べる',
 
