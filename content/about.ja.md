@@ -20,7 +20,7 @@
 openFrameworksは、汎用的な「糊」のような役割を果たすようにデザインされていて、下記の一般的に広く利用されているライブラリー群をまとめ上げています。
 
 * グラフィクス：[OpenGL](http://www.opengl.org/), [GLEW](http://glew.sourceforge.net/), [GLUT](http://www.opengl.org/resources/libraries/glut/), [libtess2](https://code.google.com/p/libtess2/), [cairo](http://cairographics.org/)
-* オーディオの入出力と分析：[rtAudio](http://www.music.mcgill.ca/~gary/rtaudio/), [PortAudio](http://www.portaudio.com/), [OpenAL](http://http://connect.creativelabs.com/openal), [Kiss FFT](http://kissfft.sourceforge.net/) または [FMOD](http://www.fmod.org/)
+* オーディオの入出力と分析：[rtAudio](https://caml.music.mcgill.ca/~gary/rtaudio/), [PortAudio](http://www.portaudio.com/), [OpenAL](http://http://connect.creativelabs.com/openal), [Kiss FFT](http://kissfft.sourceforge.net/) または [FMOD](http://www.fmod.org/)
 * フォント：[FreeType](http://freetype.sourceforge.net/index2.html)
 * イメージの読込と保存：[FreeImage](http://freeimage.sourceforge.net/)
 * 動画の再生と取込：[Quicktime](http://developer.apple.com/quicktime/),[GStreamer](http://gstreamer.freedesktop.org/), [videoInput](https://github.com/ofTheo/videoInput)
@@ -112,7 +112,7 @@ openFrameworksは本来、開発の代替手段の「骨組」を提供するこ
 
 **最新版のopenFrameworksは、どこにありますか?**
 
-最新版のリリースは、[ダウンロードページ](../downloads)にあります。同じものは、GitHub(https://github.com/openframeworks/openFrameworks/)からも入手可能です。さらに、開発中の最新のスナップショットは、[develop branch](https://github.com/openframeworks/openFrameworks/tree/develop)にあります。GitHubからoFをビルドするための詳細な情報は、[readme](https://github.com/openframeworks/openFrameworks/blob/master/readme.txt)を参照してください。GitHubに参加したい場合は、[oFとGitHubに関する文書](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)を参照してださい。
+最新版のリリースは、[ダウンロードページ](../download)にあります。同じものは、GitHub(https://github.com/openframeworks/openFrameworks/)からも入手可能です。さらに、開発中の最新のスナップショットは、[develop branch](https://github.com/openframeworks/openFrameworks/tree/develop)にあります。GitHubからoFをビルドするための詳細な情報は、[readme](https://github.com/openframeworks/openFrameworks/blob/master/readme.txt)を参照してください。GitHubに参加したい場合は、[oFとGitHubに関する文書](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)を参照してださい。
 
 **何か助けになることはありますか?**
 
@@ -146,14 +146,14 @@ openFrameworksは本来、開発の代替手段の「骨組」を提供するこ
 [5]: http://www.creativeapplications.net/?cat=261
 [6]: http://www.itee.uq.edu.au/~comp3300/Resources/C_C++_notes.pdf
 [7]: http://wiki.openframeworks.cc/index.php?title=OF_for_Processing_users
-[8]: http://oreilly.com/catalog/9780596154141/
+[8]: https://arl.human.cornell.edu/linked%20docs/Programming_Interactivity.pdf
 [9]: http://www.cplusplus.com/doc/tutorial/
 [10]: http://www.cplusplus.com/reference/
 [11]: http://stackoverflow.com/
 [12]: http://www.4p8.com/eric.brasseur/cppcen.html
 [13]: http://cprogramming.com/
 [14]: http://yosefk.com/C++fqa/
-[15]: http://www.cppreference.com/wiki/
+[15]: http://www.cppreference.com/
 
 ----------------
 貢献者とサポーター
@@ -192,7 +192,7 @@ openFramewroks開発者会議において[Ford Foundation](http://www.fordfounda
 
 **[山口情報芸術センター [YCAM]](http://www.ycam.jp/)**
 
-[YCAM](http://www.ycam.jp/)は、2008年の最初の [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam)の主催や、[LabACT series](http://interlab.ycam.jp/en/projects/labact/eye-tracking-study) におけるEyeWriteの使用の探求のような多くのoFに関連したイベント、また、[ofxTimeline](http://interlab.ycam.jp/projects/guestresearch/vol2) と [mapamok](http://interlab.ycam.jp/projects/guestresearch/vol1)のようなオープンソースのアートエンジニアリングのツールを開発する[ゲスト・リサーチ・プロジェクト](http://interlab.ycam.jp/projects/guestresearch)、最近では、[第3回openFramewroks](http://interlab.ycam.jp/projects/of-devcon2013)開発者会議を主催していただきました。感謝します。
+[YCAM](http://www.ycam.jp/)は、2008年の最初の [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam)の主催や、[LabACT series](https://special.ycam.jp/interlab/projects/labact.html) におけるEyeWriteの使用の探求のような多くのoFに関連したイベント、また、[ofxTimeline](https://special.ycam.jp/interlab/projects/guestresearch/vol2.html) と [mapamok](https://special.ycam.jp/interlab/projects/guestresearch/vol1.html)のようなオープンソースのアートエンジニアリングのツールを開発する[ゲスト・リサーチ・プロジェクト](https://special.ycam.jp/interlab/projects/guestresearch.html)、最近では、[第3回openFramewroks](https://special.ycam.jp/interlab/projects/of-devcon2013.html)開発者会議を主催していただきました。感謝します。
 
 私たちは、多くの有名な施設や組織が、複数日のワークショップと“oF Lab”イベントを開催したことを誇りに思います。([Wiki](http://wiki.openframeworks.cc/index.php?title=Education)により詳細なリストがあります。)
 
@@ -201,8 +201,8 @@ openFramewroks開発者会議において[Ford Foundation](http://www.fordfounda
 * [Fabrica: The Benetton Group Communications Research Center](http://www.fabrica.it/)
 * [Graphic Design Festival Breda](http://www.graphicdesignfestival.nl/en/)
 * [iMAL Center for for Digital Cultures and Technology](http://www.imal.org/)
-* [MediaLab Prado](http://medialab-prado.es/)
+* [MediaLab Matadero](https://www.medialab-matadero.es/en)
 * [New York University Interactive Telecommunication Program](http://itp.nyu.edu/itp/) (ITP)
 * [Pratersauna Digital LAB](https://vimeo.com/psdl)
-* [Resonate.io Festival](http://resonate.io/)
+* [Resonate.io Festival](https://wikipedia.org/wiki/Resonate_(festival))
 * [Victoria and Albert Museum](http://www.vam.ac.uk/)
