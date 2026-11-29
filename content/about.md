@@ -111,7 +111,7 @@ For example, we chose GLUT as the windowing library. Primarily, because it's fai
 
 **Where can I see the latest version of openFrameworks?**
 
-The most recent release is available from the [downloads](../downloads) page, which is also available on [github](https://github.com/openframeworks/openFrameworks/). The absolutely most recent version of openFrameworks is located in the [master branch](https://github.com/openframeworks/openFrameworks/tree/master). For more information about building OF from Github, see the [readme](https://github.com/openframeworks/openFrameworks/blob/master/INSTALL_FROM_GITHUB.md). For more information about contributing to Github, see [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow).
+The most recent release is available from the [downloads](../downloads) page, which is also available on [GitHub](https://github.com/openframeworks/openFrameworks/). The absolutely most recent version of openFrameworks is located in the [master branch](https://github.com/openframeworks/openFrameworks/tree/master). For more information about building OF from GitHub, see the [readme](https://github.com/openframeworks/openFrameworks/blob/master/INSTALL_FROM_GITHUB.md). For more information about contributing to GitHub, see [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow).
 
 **How can I help?**
 
@@ -126,7 +126,7 @@ For several reasons &mdash; first, it is practical. Because openFrameworks is st
 We don't really expect that openFrameworks should be used as a teaching tool for C++, but we imagine that it might be a "first step" for those interested in dabbling with C++. We promote an active community on the [forum](http://forum.openframeworks.cc/), so we would recommend you post some questions there. We would also recommend: 
 
 * [C and C++ in 5 days][6] by Philip Machanick, which is one of the best documents we've seen about learning C++ (and in 5 days, no less!).
-* [OF for processing users][7] by Zach Gage, for those transitioning from Processing.
+* [OF for Processing users][7] by Zach Gage, for those transitioning from Processing.
 * [C++ tutorial for C users][12] for those transitioning from C.
 * [Programming Interactivity][8] by Joshua Noble, which covers openFrameworks 0.062 as well as Processing and Arduino.
 * [StackOverflow][11] is a great community for asking general and more esoteric questions.
