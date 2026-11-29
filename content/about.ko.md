@@ -198,7 +198,7 @@ OF에 대한 지속적인 지원을 해준 [YCAM](http://www.ycam.jp/en/)에게 
 * [Eyeo festival](http://eyeofestival.com/)
 * [Fabrica: The Benetton Group Communications Research Center](http://www.fabrica.it/)
 * [Graphic Design Festival Breda](http://www.graphicdesignfestival.nl/en/)
-* [iMAL Center for for Digital Cultures and Technology](http://www.imal.org/)
+* [iMAL Center for Digital Cultures and Technology](http://www.imal.org/)
 * [MediaLab Prado](http://medialab-prado.es/)
 * [New York University Interactive Telecommunication Program](http://itp.nyu.edu/itp/) (ITP)
 * [Pratersauna Digital LAB](https://vimeo.com/psdl)
