@@ -45,7 +45,7 @@ openFrameworks is guided by a number of goals: it should be collaborative, usabl
 
 openFrameworks development is collaborative. It thrives on the contributions of [many people](https://github.com/openframeworks/openFrameworks/contributors), who engage in [frequent discussion](http://forum.openframeworks.cc/), and collaborate on [addons](http://ofxaddons.com/) and [projects](../gallery). We encourage people to make openFrameworks their own, and contribute to the ecosystem.
 
-openFrameworks is developed in a collaborative way. We use git, a distributed versioning system, which means also that people can branch, experiment, and make suggestions. If you look at the network diagram on GitHub, it's looks like some alien diagram, full of weaving branches, code pulling apart and coming together. There's a huge community, all over the world, working on the core code: fixing bugs, submitting pull requests, and shaping the tool the way they want to see it. It's a world wide project, and it's common to wake up in the USA to an inbox full of pull requests and issues emails from coders in Asia and Europe. Over 70 people have contributed to the openFrameworks core directly, and hundreds of people have forked the code or contributed in other ways.
+openFrameworks is developed in a collaborative way. We use git, a distributed versioning system, which means also that people can branch, experiment, and make suggestions. If you look at the network diagram on GitHub, it looks like some alien diagram, full of weaving branches, code pulling apart and coming together. There's a huge community, all over the world, working on the core code: fixing bugs, submitting pull requests, and shaping the tool the way they want to see it. It's a world wide project, and it's common to wake up in the USA to an inbox full of pull requests and issues emails from coders in Asia and Europe. Over 70 people have contributed to the openFrameworks core directly, and hundreds of people have forked the code or contributed in other ways.
 
 **Simplicity**
 
@@ -63,7 +63,7 @@ Student first is the motto. A lot of the thinking guiding openFrameworks is: wha
 
 openFrameworks is a cross-platform toolkit. openFrameworks supports as many development environments and operating systems as possible. When you download openFrameworks, you can pick your platform and development environment of choice, and have projects and examples ready to learn from and play with. Difficult to port code is kept out of the core, and kept in addons instead.
 
-openFrameworks is designed to work on a multitude of platforms: OS X, Windows, Linux, iOS, Android, embedded ARM Linux systems, as well as experimental platforms such as BlackBerry PlayBook. openFrameworks developers have devised some clever ways of interfacing with other languages, such such as Java in the case of Android, or Objective-C in the case of iOS.
+openFrameworks is designed to work on a multitude of platforms: OS X, Windows, Linux, iOS, Android, embedded ARM Linux systems, as well as experimental platforms such as BlackBerry PlayBook. openFrameworks developers have devised some clever ways of interfacing with other languages, such as Java in the case of Android, or Objective-C in the case of iOS.
 
 The joy of a cross-platform library is that it's easy to port your ideas from platform to platform. You can sketch on your laptop then immediately run it on your phone. It allows your ideas to come first, without worrying about the grunt work in making something work across platforms.
 
@@ -101,7 +101,7 @@ There are plenty of libraries that make it easier to make software, especially w
 
 Originally, openFrameworks was meant to provide a "bare-bones" alternative. We wanted to write a library that would be the bare minimum necessary to get started doing audio-visual work with C++.
 
-Over time, openFrameworks has evolved into a much more robust toolkit. Now, one of the biggest differences is audience. Our intended audience are folks using computers for creative, artistic expression, and who would like low level access to the data inside of media in order manipulate, analyze or explore.
+Over time, openFrameworks has evolved into a much more robust toolkit. Now, one of the biggest differences is audience. Our intended audience are folks using computers for creative, artistic expression, and who would like low level access to the data inside of media in order to manipulate, analyze or explore.
 
 **Why did you choose to wrap this library?**
 
@@ -111,7 +111,7 @@ For example, we chose GLUT as the windowing library. Primarily, because it's fai
 
 **Where can I see the latest version of openFrameworks?**
 
-The most recent release is available from the [downloads](../download) page, which is also available on [github](https://github.com/openframeworks/openFrameworks/). The absolutely most recent version of openFrameworks is located in the [master branch](https://github.com/openframeworks/openFrameworks/tree/master). For more information about building OF from Github, see the [readme](https://github.com/openframeworks/openFrameworks/blob/master/INSTALL_FROM_GITHUB.md). For more information about contributing to Github, see [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow).
+The most recent release is available from the [downloads](../download) page, which is also available on [GitHub](https://github.com/openframeworks/openFrameworks/). The absolutely most recent version of openFrameworks is located in the [master branch](https://github.com/openframeworks/openFrameworks/tree/master). For more information about building OF from GitHub, see the [readme](https://github.com/openframeworks/openFrameworks/blob/master/INSTALL_FROM_GITHUB.md). For more information about contributing to GitHub, see [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow).
 
 **How can I help?**
 
@@ -126,7 +126,7 @@ For several reasons &mdash; first, it is practical. Because openFrameworks is st
 We don't really expect that openFrameworks should be used as a teaching tool for C++, but we imagine that it might be a "first step" for those interested in dabbling with C++. We promote an active community on the [forum](http://forum.openframeworks.cc/), so we would recommend you post some questions there. We would also recommend: 
 
 * [C and C++ in 5 days][6] by Philip Machanick, which is one of the best documents we've seen about learning C++ (and in 5 days, no less!).
-* [OF for processing users][7] by Zach Gage, for those transitioning from Processing.
+* [OF for Processing users][7] by Zach Gage, for those transitioning from Processing.
 * [C++ tutorial for C users][12] for those transitioning from C.
 * [Programming Interactivity][8] by Joshua Noble, which covers openFrameworks 0.062 as well as Processing and Arduino.
 * [StackOverflow][11] is a great community for asking general and more esoteric questions.
@@ -198,7 +198,7 @@ We are proud to acknowledge institutions and organizations which have hosted mul
 * [Eyeo festival](http://eyeofestival.com/)
 * [Fabrica: The Benetton Group Communications Research Center](http://www.fabrica.it/)
 * [Graphic Design Festival Breda](http://www.graphicdesignfestival.nl/en/)
-* [iMAL Center for for Digital Cultures and Technology](http://www.imal.org/)
+* [iMAL Center for Digital Cultures and Technology](http://www.imal.org/)
 * [MediaLab Matadero](https://www.medialab-matadero.es/en)
 * [New York University Interactive Telecommunication Program](http://itp.nyu.edu/itp/) (ITP)
 * [Pratersauna Digital LAB](https://vimeo.com/psdl)

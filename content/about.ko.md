@@ -111,7 +111,7 @@ faq
 
 **최신버전의 openFrameworks는 어디에서 구할 수 있나요?**
 
-최종 릴리즈는 [downloads](../download) 페이지에서 구할 수 있고, [github](https://github.com/openframeworks/openFrameworks/)페이지에서도 다운받을 수 있습니다. 가장 최신의 버전은 [develop branch](https://github.com/openframeworks/openFrameworks/tree/develop)에 위치해 있습니다. Github에서 OF 빌드에 관한 정보는 [readme](https://github.com/openframeworks/openFrameworks/blob/master/readme.txt)를 참고해 주십시오. Github을 통한 공헌에 관한 정보를 원하시면, [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)를 참고해주십시오.
+최종 릴리즈는 [downloads](../download) 페이지에서 구할 수 있고, [GitHub](https://github.com/openframeworks/openFrameworks/)페이지에서도 다운받을 수 있습니다. 가장 최신의 버전은 [develop branch](https://github.com/openframeworks/openFrameworks/tree/develop)에 위치해 있습니다. Github에서 OF 빌드에 관한 정보는 [readme](https://github.com/openframeworks/openFrameworks/blob/master/readme.txt)를 참고해 주십시오. Github을 통한 공헌에 관한 정보를 원하시면, [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)를 참고해주십시오.
 
 **제가 도울 수 있는 방법은 없나요?**
 
@@ -198,7 +198,7 @@ OF에 대한 지속적인 지원을 해준 [YCAM](http://www.ycam.jp/en/)에게 
 * [Eyeo festival](http://eyeofestival.com/)
 * [Fabrica: The Benetton Group Communications Research Center](http://www.fabrica.it/)
 * [Graphic Design Festival Breda](http://www.graphicdesignfestival.nl/en/)
-* [iMAL Center for for Digital Cultures and Technology](http://www.imal.org/)
+* [iMAL Center for Digital Cultures and Technology](http://www.imal.org/)
 * [MediaLab Matadero](https://www.medialab-matadero.es/en)
 * [New York University Interactive Telecommunication Program](http://itp.nyu.edu/itp/) (ITP)
 * [Pratersauna Digital LAB](https://vimeo.com/psdl)

@@ -64,7 +64,7 @@ MESSAGES = {
 
     'Getting Started!': '從這裡開始!',
 
-    'Download & set up openFrameworks': '下載與安裝openFramewroks',
+    'Download & set up openFrameworks': '下載與安裝openFrameworks',
 
     'Explore the examples': '探索範例',
 
