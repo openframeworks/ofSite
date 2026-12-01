@@ -20,7 +20,7 @@
 오픈프레임웍스는 범용적인 "접착제"의 역할을 하도록 디자인되었으며, 아래에 나열된 공용 라이브러리들을 포함하고 있습니다 : 
 
 * 그래픽 : [OpenGL](http://www.opengl.org/), [GLEW](http://glew.sourceforge.net/), [GLUT](http://www.opengl.org/resources/libraries/glut/), [libtess2](https://code.google.com/p/libtess2/) and [cairo](http://cairographics.org/)
-* 오디오 입력, 출력 및 분석 : [rtAudio](http://www.music.mcgill.ca/~gary/rtaudio/), [PortAudio](http://www.portaudio.com/), [OpenAL](http://http://connect.creativelabs.com/openal) 그리고 [Kiss FFT](http://kissfft.sourceforge.net/) or [FMOD](http://www.fmod.org/)
+* 오디오 입력, 출력 및 분석 : [rtAudio](https://caml.music.mcgill.ca/~gary/rtaudio/), [PortAudio](http://www.portaudio.com/), [OpenAL](http://http://connect.creativelabs.com/openal) 그리고 [Kiss FFT](http://kissfft.sourceforge.net/) or [FMOD](http://www.fmod.org/)
 * 폰트 : [FreeType](http://freetype.sourceforge.net/index2.html)
 * 이미지 불러오기 및 저장 : [FreeImage](http://freeimage.sourceforge.net/) 
 * 비디오 재생 및 웹캠 : [Quicktime](http://developer.apple.com/quicktime/), [GStreamer](http://gstreamer.freedesktop.org/) and [videoInput](https://github.com/ofTheo/videoInput)
@@ -111,7 +111,7 @@ faq
 
 **최신버전의 openFrameworks는 어디에서 구할 수 있나요?**
 
-최종 릴리즈는 [downloads](../downloads) 페이지에서 구할 수 있고, [GitHub](https://github.com/openframeworks/openFrameworks/)페이지에서도 다운받을 수 있습니다. 가장 최신의 버전은 [develop branch](https://github.com/openframeworks/openFrameworks/tree/develop)에 위치해 있습니다. GitHub에서 OF 빌드에 관한 정보는 [readme](https://github.com/openframeworks/openFrameworks/blob/master/readme.txt)를 참고해 주십시오. GitHub을 통한 공헌에 관한 정보를 원하시면, [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)를 참고해주십시오.
+최종 릴리즈는 [downloads](../download) 페이지에서 구할 수 있고, [GitHub](https://github.com/openframeworks/openFrameworks/)페이지에서도 다운받을 수 있습니다. 가장 최신의 버전은 [develop branch](https://github.com/openframeworks/openFrameworks/tree/develop)에 위치해 있습니다. Github에서 OF 빌드에 관한 정보는 [readme](https://github.com/openframeworks/openFrameworks/blob/master/readme.txt)를 참고해 주십시오. Github을 통한 공헌에 관한 정보를 원하시면, [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow)를 참고해주십시오.
 
 **제가 도울 수 있는 방법은 없나요?**
 
@@ -143,14 +143,14 @@ addon을 제작하거나, 문서를 작성하는것을 돕는 방법도 있습�
 [5]: http://www.creativeapplications.net/?cat=261
 [6]: http://www.itee.uq.edu.au/~comp3300/Resources/C_C++_notes.pdf
 [7]: http://wiki.openframeworks.cc/index.php?title=OF_for_Processing_users
-[8]: http://oreilly.com/catalog/9780596154141/
+[8]: https://arl.human.cornell.edu/linked%20docs/Programming_Interactivity.pdf
 [9]: http://www.cplusplus.com/doc/tutorial/
 [10]: http://www.cplusplus.com/reference/
 [11]: http://stackoverflow.com/
 [12]: http://www.4p8.com/eric.brasseur/cppcen.html
 [13]: http://cprogramming.com/
 [14]: http://yosefk.com/C++fqa/
-[15]: http://www.cppreference.com/wiki/
+[15]: http://www.cppreference.com/
 
 
 ----------------
@@ -189,7 +189,7 @@ addon을 제작하거나, 문서를 작성하는것을 돕는 방법도 있습�
 
 **[Yamaguchi Center for Arts and Media](http://www.ycam.jp/en/)**
 
-OF에 대한 지속적인 지원을 해준 [YCAM](http://www.ycam.jp/en/)에게 감사의 말씀을 드립니다. 2008년 YCAM은 아시아에서는 처음으로 [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam)을 주최하였고, 이후에도 EyeWrtier를 연구해보는 [LabACT series](http://interlab.ycam.jp/en/projects/labact/eye-tracking-study), "오픈소스 예술 공학 도구"를 개발하고 있는 주목받는 개발자들을 초청하는 [Guest Research Projects](http://interlab.ycam.jp/en/projects/guestresearch) ([ofxTimeline](http://interlab.ycam.jp/en/projects/guestresearch/vol2), [mapamok](http://interlab.ycam.jp/en/projects/guestresearch/vol1))등 OF관련 이벤트를 주최해 주었습니다. 또한 최근에는 [세번째 openFrameworks 개발자 컨퍼런스](http://interlab.ycam.jp/en/projects/of-devcon2013)를 주최 해주었습니다.
+OF에 대한 지속적인 지원을 해준 [YCAM](http://www.ycam.jp/en/)에게 감사의 말씀을 드립니다. 2008년 YCAM은 아시아에서는 처음으로 [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam)을 주최하였고, 이후에도 EyeWrtier를 연구해보는 [LabACT series](https://special.ycam.jp/interlab/en/projects/labact.html), "오픈소스 예술 공학 도구"를 개발하고 있는 주목받는 개발자들을 초청하는 [Guest Research Projects](https://special.ycam.jp/interlab/en/projects/guestresearch.html) ([ofxTimeline](https://special.ycam.jp/interlab/en/projects/guestresearch/vol2.html), [mapamok](https://special.ycam.jp/interlab/en/projects/guestresearch/vol1.html))등 OF관련 이벤트를 주최해 주었습니다. 또한 최근에는 [세번째 openFrameworks 개발자 컨퍼런스](https://special.ycam.jp/interlab/en/projects/of-devcon2013.html)를 주최 해주었습니다.
 
 우리는 아래 기관과 협회등에서 주최된 수 일간의 교육 워크샵, 그리고 "OF Lab"이벤트가 있었다는 사실을 알려드림에 있어 영광스럽게 생각합니다.([the wiki](http://wiki.openframeworks.cc/index.php?title=Education)페이지를 확인해주세요) :
 
@@ -199,8 +199,8 @@ OF에 대한 지속적인 지원을 해준 [YCAM](http://www.ycam.jp/en/)에게 
 * [Fabrica: The Benetton Group Communications Research Center](http://www.fabrica.it/)
 * [Graphic Design Festival Breda](http://www.graphicdesignfestival.nl/en/)
 * [iMAL Center for Digital Cultures and Technology](http://www.imal.org/)
-* [MediaLab Prado](http://medialab-prado.es/)
+* [MediaLab Matadero](https://www.medialab-matadero.es/en)
 * [New York University Interactive Telecommunication Program](http://itp.nyu.edu/itp/) (ITP)
 * [Pratersauna Digital LAB](https://vimeo.com/psdl)
-* [Resonate.io Festival](http://resonate.io/)
+* [Resonate.io Festival](https://wikipedia.org/wiki/Resonate_(festival))
 * [Victoria and Albert Museum](http://www.vam.ac.uk/)

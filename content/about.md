@@ -21,7 +21,7 @@
 openFrameworks is designed to work as a general purpose glue, and wraps together several commonly used libraries, including:
 
 * [OpenGL](http://www.opengl.org/), [GLEW](http://glew.sourceforge.net/), [GLUT](http://www.opengl.org/resources/libraries/glut/), [libtess2](https://code.google.com/p/libtess2/) and [cairo](http://cairographics.org/) for graphics
-* [rtAudio](http://www.music.mcgill.ca/~gary/rtaudio/), [PortAudio](http://www.portaudio.com/), [OpenAL](https://www.openal.org/) and [Kiss FFT](http://kissfft.sourceforge.net/) or [FMOD](http://www.fmod.org/) for audio input, output and analysis
+* [rtAudio](https://caml.music.mcgill.ca/~gary/rtaudio/), [PortAudio](http://www.portaudio.com/), [OpenAL](https://www.openal.org/) and [Kiss FFT](http://kissfft.sourceforge.net/) or [FMOD](http://www.fmod.org/) for audio input, output and analysis
 * [FreeType](http://freetype.sourceforge.net/index2.html) for fonts
 * [FreeImage](http://freeimage.sourceforge.net/) for image saving and loading
 * [Quicktime](http://developer.apple.com/quicktime/), [GStreamer](http://gstreamer.freedesktop.org/) and [videoInput](https://github.com/ofTheo/videoInput) for video playback and grabbing
@@ -111,7 +111,7 @@ For example, we chose GLUT as the windowing library. Primarily, because it's fai
 
 **Where can I see the latest version of openFrameworks?**
 
-The most recent release is available from the [downloads](../downloads) page, which is also available on [GitHub](https://github.com/openframeworks/openFrameworks/). The absolutely most recent version of openFrameworks is located in the [master branch](https://github.com/openframeworks/openFrameworks/tree/master). For more information about building OF from GitHub, see the [readme](https://github.com/openframeworks/openFrameworks/blob/master/INSTALL_FROM_GITHUB.md). For more information about contributing to GitHub, see [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow).
+The most recent release is available from the [downloads](../download) page, which is also available on [GitHub](https://github.com/openframeworks/openFrameworks/). The absolutely most recent version of openFrameworks is located in the [master branch](https://github.com/openframeworks/openFrameworks/tree/master). For more information about building OF from GitHub, see the [readme](https://github.com/openframeworks/openFrameworks/blob/master/INSTALL_FROM_GITHUB.md). For more information about contributing to GitHub, see [this document](https://github.com/openframeworks/openFrameworks/wiki/openFrameworks-git-workflow).
 
 **How can I help?**
 
@@ -143,14 +143,14 @@ We don't really expect that openFrameworks should be used as a teaching tool for
 [5]: http://www.creativeapplications.net/?cat=261
 [6]: http://doc.gold.ac.uk/~mus02mg/creativecomputation/wp-content/uploads/c-5days.pdf
 [7]: http://wiki.openframeworks.cc/index.php?title=OF_for_Processing_users
-[8]: http://oreilly.com/catalog/9780596154141/
+[8]: https://arl.human.cornell.edu/linked%20docs/Programming_Interactivity.pdf
 [9]: http://www.cplusplus.com/doc/tutorial/
 [10]: http://www.cplusplus.com/reference/
 [11]: http://stackoverflow.com/
 [12]: http://www.ericbrasseur.org/cppcen.html
 [13]: http://cprogramming.com/
 [14]: http://yosefk.com/C++fqa/
-[15]: http://www.cppreference.com/wiki/
+[15]: http://www.cppreference.com/
 
 
 ----------------
@@ -189,7 +189,8 @@ We would like to thank the [Frank-Ratchye STUDIO for Creative Inquiry](http://st
 
 **[Yamaguchi Center for Arts and Media](http://www.ycam.jp/en/)**
 
-We would like to thank [YCAM](http://www.ycam.jp/en/) for their ongoing support for OF. In 2008 YCAM hosted the first [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam) in Asia, and have since hosted many OF-related events such as: the [LabACT series](http://interlab.ycam.jp/en/projects/labact/eye-tracking-study) exploring uses of the EyeWriter, the first two [Guest Research Projects](http://interlab.ycam.jp/en/projects/guestresearch) which featured OF developers working on open source arts engineering tools like [ofxTimeline](http://interlab.ycam.jp/en/projects/guestresearch/vol2) and [mapamok](http://interlab.ycam.jp/en/projects/guestresearch/vol1), and most recently YCAM has hosted the [third openFrameworks developers conference](http://interlab.ycam.jp/en/projects/of-devcon2013).
+We would like to thank [YCAM](http://www.ycam.jp/en/) for their ongoing support for OF. In 2008 YCAM hosted the first [OF workshop](http://wiki.openframeworks.cc/index.php?title=OfYcam) in Asia, and have since hosted many OF-related events such as: the [LabACT series](https://special.ycam.jp/interlab/en/projects/labact.html) exploring uses of the EyeWriter, the first two 
+[Guest Research Projects](https://special.ycam.jp/interlab/en/projects/guestresearch.html) which featured OF developers working on open source arts engineering tools like [ofxTimeline](https://special.ycam.jp/interlab/en/projects/guestresearch/vol2.html) and [mapamok](https://special.ycam.jp/interlab/en/projects/guestresearch/vol1.html), and most recently YCAM has hosted the [third openFrameworks developers conference](https://special.ycam.jp/interlab/en/projects/of-devcon2013.html).
 
 We are proud to acknowledge institutions and organizations which have hosted multi-day educational workshops and "OF Lab" events (see [the wiki](http://wiki.openframeworks.cc/index.php?title=Education) for a more complete list): 
 
@@ -198,8 +199,8 @@ We are proud to acknowledge institutions and organizations which have hosted mul
 * [Fabrica: The Benetton Group Communications Research Center](http://www.fabrica.it/)
 * [Graphic Design Festival Breda](http://www.graphicdesignfestival.nl/en/)
 * [iMAL Center for Digital Cultures and Technology](http://www.imal.org/)
-* [MediaLab Prado](http://medialab-prado.es/)
+* [MediaLab Matadero](https://www.medialab-matadero.es/en)
 * [New York University Interactive Telecommunication Program](http://itp.nyu.edu/itp/) (ITP)
 * [Pratersauna Digital LAB](https://vimeo.com/psdl)
-* [Resonate.io Festival](http://resonate.io/)
+* [Resonate.io Festival](https://wikipedia.org/wiki/Resonate_(festival))
 * [Victoria and Albert Museum](http://www.vam.ac.uk/)
