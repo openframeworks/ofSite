@@ -28,8 +28,8 @@
 [이맥스 기능 정리](http://en.wikipedia.org/wiki/Emacs#Features)   
 [이맥스 튜토리얼](http://www2.lib.uchicago.edu/keith/tcl-course/emacs-tutorial.html)   
 [빔(vim)](http://www.vim.org/)   
-[빔 치트 시트/튜토리얼](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)   
-[빔 인터페이스 튜토리얼](http://www.openvim.com/tutorial.html)   
+[빔 치트 시트/튜토리얼](https://web.archive.org/web/20260107002430/http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)   
+[빔 인터페이스 튜토리얼](https://openvim.com/)   
 [빔 게임](http://vim-adventures.com/)   
 
 
