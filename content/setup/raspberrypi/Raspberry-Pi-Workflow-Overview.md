@@ -25,8 +25,9 @@ Although you can do all copy/move/edit operations through a shell, you may prefe
 [emacs feature list](http://en.wikipedia.org/wiki/Emacs#Features)   
 [emacs tutorial](http://www2.lib.uchicago.edu/keith/tcl-course/emacs-tutorial.html)   
 [vim](http://www.vim.org/)   
-[vim cheat sheet/tutorial](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)   
-[vim interactive tutorial](http://www.openvim.com/tutorial.html)   
+[vim cheat sheet/tutorial](https://web.archive.org/web/20260107002430/http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)   
+[vim interactive tutorial](https://openvim.com/)   
 [vim game](http://vim-adventures.com/)   
+[vimtutor in the browser](https://www.vimninja.com/vimtutor)   
 
 

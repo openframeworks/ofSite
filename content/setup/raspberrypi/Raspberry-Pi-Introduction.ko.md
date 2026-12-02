@@ -40,7 +40,7 @@ bash와 [bash 스크립트 작성](http://linuxconfig.org/Bash_scripting_Tutoria
 
 [`이맥스(emacs)`](http://www.gnu.org/software/emacs/)는 아주 강력한 텍스 편집기로, [통합개발환경(IDE)이나 운영체제(OS)에 거의 가깝습니다](http://en.wikipedia.org/wiki/Emacs#Features). 아마도 이맥스에 대해서만 일주일동안 얘기할수 있겠지만, 여기 시작하기에 좋은 [멋진 튜토리얼](http://www2.lib.uchicago.edu/keith/tcl-course/emacs-tutorial.html)이 있습니다. 만약 여러분의 리눅스 이미지가 이맥스를 기본적으로 갖고 있지 않다면, `sudo apt-get install emacs`명령어를 실행해야 합니다.
 
-마지막으로 [`빔(vim)`](http://www.vim.org/)은 하드코어 리눅스 유저를 위한 텍스트 편집기입니다. [인터랙티브 튜토리얼](http://www.openvim.com/tutorial.html)이나 요 [재밌는 게임](http://vim-adventures.com/)를 통해 [complicated beast](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)에 대해 배운다면 여러분도 하드코어 유저가 될 수 있습니다. 빔은 `sudo apt-get install vim` 명령어로 인스톨할 수 있습니다(역자 주 : 라즈베리파이에는 대부분 기본적으로 빔이 설치되어 있습니다). 예를들어 프로젝트의 ofApp.cpp파일을 편집하려면, `testApp.cpp` 명령어를 사용합니다.
+마지막으로 [`빔(vim)`](http://www.vim.org/)은 하드코어 리눅스 유저를 위한 텍스트 편집기입니다. [인터랙티브 튜토리얼](https://openvim.com/)이나 요 [재밌는 게임](http://vim-adventures.com/)를 통해 [complicated beast](https://web.archive.org/web/20260107002430/http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)에 대해 배운다면 여러분도 하드코어 유저가 될 수 있습니다. 빔은 `sudo apt-get install vim` 명령어로 인스톨할 수 있습니다(역자 주 : 라즈베리파이에는 대부분 기본적으로 빔이 설치되어 있습니다). 예를들어 프로젝트의 ofApp.cpp파일을 편집하려면, `testApp.cpp` 명령어를 사용합니다.
 
 
 ## 라즈베리파이란
